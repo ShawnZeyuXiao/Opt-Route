@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+pydantic
+osmnx
+networkx
+scikit-learn
